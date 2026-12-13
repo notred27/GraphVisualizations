@@ -17,7 +17,7 @@ import javax.swing.event.MouseInputListener;
 // If char is lex. lower than parent, z = z -1, higher z = z + 1, same z = z (maybe a percentage of each height ring based on lex. distance?)
 
 
-public class ploar_canvas extends JPanel implements MouseInputListener {
+public class polar_canvas extends JPanel implements MouseInputListener {
     int WIDTH = 600;
     int HEIGHT = 600;
     int CLOCK_DELAY = 10;
@@ -31,7 +31,7 @@ public class ploar_canvas extends JPanel implements MouseInputListener {
 
     double[] camera = new double[]{0,0, 0};
 
-    public ploar_canvas() {
+    public polar_canvas() {
     
         // root.insert("cat");
         // root.insert("can");
@@ -309,7 +309,6 @@ public class ploar_canvas extends JPanel implements MouseInputListener {
     @Override
     public void mouseExited(MouseEvent e) {
         // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'mouseExited'");
     }
 
 }

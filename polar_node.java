@@ -54,7 +54,7 @@ public class polar_node {
 
     public void insert(String word) {
 
-        if (word == ""){
+        if (word.isEmpty()){
             return;
         }
 
@@ -72,7 +72,7 @@ public class polar_node {
 
 
     public void insert_helper(String word, polar_node root) {
-        if (word == ""){
+        if (word.isEmpty()){
             return;
         }
 
